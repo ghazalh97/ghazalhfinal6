@@ -1,0 +1,35 @@
+SETUP:
+pnpm install
+pnpm dev
+
+OPEN:
+http://localhost:3000
+
+BUILD:
+pnpm build
+
+DEPLOY:
+vercel
+
+EDIT COLORS:
+app/globals.css (line 7-30)
+
+EDIT TEXT:
+lib/i18n.ts
+
+FILES TO KNOW:
+- app/page.tsx          (dashboard)
+- app/goals/            (goal pages)
+- components/           (components)
+- lib/                  (logic)
+
+TAILWIND:
+- bg-indigo-600         (primary)
+- text-purple-600       (accent)
+- rounded-lg            (corners)
+- shadow-lg             (shadow)
+- hover:shadow-xl       (hover)
+- grid grid-cols-3      (grid)
+- flex items-center     (flex)
+
+THAT'S IT! START CREATING GOALS!
